@@ -1,0 +1,96 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 32px;
+  max-width: 1280px;
+  margin: 16px auto;
+  background: rgba(10, 15, 35, 0.75);
+  border: 1.5px solid rgba(255, 215, 0, 0.12);
+  backdrop-filter: blur(20px);
+  border-radius: 32px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4),
+    0 0 40px rgba(255, 215, 0, 0.08),
+    inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ffeb3b 0%, #ffd700 50%, #ff9800 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(20, 30, 60, 0.6);
+  border: 1.5px solid rgba(100, 200, 255, 0.2);
+  border-radius: 999px;
+  padding: 8px 12px;
+  box-shadow: 0 8px 24px rgba(100, 200, 255, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.search-bar:focus-within {
+  border-color: rgba(100, 200, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(100, 200, 255, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #f5f5f5;
+  font-size: 0.96rem;
+}
+
+.search-bar input::placeholder {
+  color: rgba(245, 245, 245, 0.68);
+}
+
+.search-bar button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffeb3b 0%, #ffd700 100%);
+  color: #1a1a1a;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.3);
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.search-bar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 35px rgba(255, 215, 0, 0.4);
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #e5d7bc;
+}
+
+.nav-right span {
+  font-size: 0.96rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
